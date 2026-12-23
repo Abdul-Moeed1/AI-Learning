@@ -1,0 +1,13 @@
+AM covers 12:00 midnight to 11:59 AM (morning), and PM covers 12:00 noon to 11:59 PM (afternoon, evening, and night).
+• AM (ante meridiem, "before midday"): Starts at midnight (00:00) and runs through late morning (11:59).
+• PM (post meridiem, "after midday"): Starts at noon (12:00) and runs through late night (23:59).
+• The 12:00 trap: 12:00 AM is midnight (start of the day) and 12:00 PM is noon (middle of the day). When schedules or legal deadlines might be misread, people often write 12 noon, 12 midnight, 11:59 PM, or 12:01 AM instead.
+
+Quick 12-hour to 24-hour conversions
+
+• 12:00 AM – 12:59 AM: Subtract 12 hours (12:30 AM → 00:30).
+• 1:00 AM – 11:59 AM: Keep the same numbers (8:15 AM → 08:15).
+• 12:00 PM – 12:59 PM: Keep the same numbers (12:30 PM → 12:30).
+• 1:00 PM – 11:59 PM: Add 12 hours (6:00 PM → 18:00).
+For a full conversion chart and edge-case notes, see timeanddate.com's AM and PM guide.
+If you have a specific timestamp or time-zone conversion (for example, converting PKT to UTC or US time for a meeting), share it and I can convert it directly.
